@@ -1,0 +1,9 @@
+## Title: MyAchievementTracker
+## Description: Visar framsteg för valda achievements i en flyttbar panel. Högerklicka en achievement i journalen eller använd /mat.
+## Author: Local
+## Version: 1.0.0
+## AddOnVersion: 1
+## APIVersion: 101047
+## SavedVariables: MATSavedVariables
+
+MyAchievementTracker.lua
